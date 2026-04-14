@@ -7,7 +7,7 @@ def setup_data():
         print("Baixando dados...")
         url = "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-01.parquet"
         df_parquet = pd.read_parquet(url)
-        df_parquet.head(100000).to_csv(csv_path, index=False)
+        df_parquet.head(1000000).to_csv(csv_path, index=False)
         print("Arquivo CSV criado para o desafio!")
 
 def extract_data():
